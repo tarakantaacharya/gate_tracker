@@ -1,0 +1,21 @@
+version: "3.9"
+
+services:
+  server:
+    build: ./server
+    container_name: gate-tracker-server
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./server:/app
+    environment:
+      - DATABASE_URL=file:./database.db
+    command: sh -c "npx prisma migrate deploy && npm start"
+  
+  client:
+    build: ./client
+    container_name: gate-tracker-client
+    ports:
+      - "3000:80"
+    depends_on:
+      - server

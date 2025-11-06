@@ -1,0 +1,20 @@
+[
+  {
+    "date": "Nov 8",
+    "subject": "Discrete Maths",
+    "task": "Topic Test 1 (Logic) + Topic Test 2 (Sets, Relations)",
+    "completed": false
+  },
+  {
+    "date": "Nov 9",
+    "subject": "Discrete Maths",
+    "task": "Topic Test 3 (Group) + Topic Test 4 (Combinatorics)",
+    "completed": false
+  },
+  {
+    "date": "Nov 10",
+    "subject": "Discrete Maths",
+    "task": "Topic Test 5 (Graph) + PYQs Day 1 (Logic/Sets)",
+    "completed": false
+  }
+]
